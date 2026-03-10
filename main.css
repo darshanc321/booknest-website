@@ -1,0 +1,287 @@
+/*Constrains the max-width of the body to 1024 pixels and width of the web page to 95% for readability*/
+body {
+    max-width: 1024px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 0 2%;
+}
+
+/*Floats the logo to the left so it aligns with the page's heading. The fixed width of the logo ensures the size of the log stays consistent across the website*/
+#logo {
+    width: 120px;
+    height: auto;
+    margin-right: 20px;
+    float: left;
+}
+
+/*The CSS code below separates the header from the main content of the page by creating a boreder line*/
+header {
+    border-bottom: 2px solid rgb(6, 159, 224);
+    margin-bottom: 1.5em;
+}
+
+/*The code below styles the footer of each page , ensuring that the text is dark grey and the footer has a white background*/
+footer {
+    clear: both;
+    color: darkgray;
+    background-color: white;
+}
+
+/*The CSS code below creates the horizontal navigation menu. Block makes sure the full area is clickable, border-right creates the separation between each option
+ font-weight is set to bold so the text in each option in the menu stands out*/
+#nav_menu_1 ul li a {
+    text-align: center;
+    display: block;
+    padding: 1em 0;
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+    text-decoration: none;
+    background-color: lightblue;
+    color: rgb(17, 108, 194);
+    font-weight: bold;
+}
+
+/*The CSS code below styles the link which is shown on the home page which the user clicks to register. The design choices were made to match the rest of the website*/
+#register_button {
+    display: inline-block;
+    padding: 0.7em 1.4em;
+    background-color: lightblue;
+    color: rgb(17, 108, 194);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid white;
+}
+
+/*The CSS code below styles the review button. Again the design choices were made to match the rest of the website*/
+#review_button {
+    display: inline-block;
+    padding: 0.7em 1.4em;
+    background-color: lightblue;
+    color: rgb(17, 108, 194);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid white;
+}
+
+/*When the review button is focused on or hovered over the text will become red*/
+#review_button:hover,
+#review_button:focus {
+    color: red;
+}
+
+/*When the register button is focused on or hovered over the text will become red*/
+#register_button:hover,
+#register_button:focus {
+    color: red;
+}
+
+/*Removes the default list styling and resets spacing for the navigation menu*/
+#nav_menu_1 ul {
+    list-style: none;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+/*Float is used to position the options horizontally. Width was caluculated by dividing 100 by 6 so the width of each option in the menu is the same*/
+#nav_menu_1 ul li {
+    float: left;
+    position: relative;
+    width: 16.6667%;
+}
+
+/*Allows flexibility for anchor sizing within navigation items*/
+#nav_menu_1 ul li a {
+    width: auto;
+}
+
+/*The CSS code below positions the sub menu directly below the parent menu item*/
+#nav_menu_1 ul ul {
+    width: 100%;
+	display: none;
+	position: absolute;
+	top: 100%;
+    left: 0;
+    margin: 0;
+    padding: 0;
+}
+
+/*The submenu will display when the user hovers over the parent menu item*/
+#nav_menu_1 ul li:hover > ul {
+    display: block;
+}
+
+/*Stacks the sub menu items vertically*/
+#nav_menu_1 ul ul li {
+    float: none;
+    width: 100%;
+}
+
+/*Submenu links span the full width of the dropdown for usability and visability*/
+#nav_menu_1 ul ul li a {
+    width: 100%;
+}
+
+/*Prevents overflow on smaller screens*/
+#nav_menu_1 ul li:last-child ul {
+    right: 0;
+    left: auto;
+}
+
+/*Contains floated navigation items*/
+#nav_menu_1 > ul::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/*Mobile menu is hidden by default*/
+#mobile_menu {
+    display: none;
+}
+
+/*Clears floated elements which ensures the content in the main starts on a new line*/
+main {
+    clear: both;
+}
+
+/*Company statement made bold and italic so it stands out*/
+#company_statement {
+    font-weight: bold;
+    font-style: italic;
+}
+
+/*Styling the aside section which contains the additional resources section with a specific background colour and width so the background doesn't go across the page*/
+#add_resources {
+    background-color: rgb(118, 170, 218);
+    width: 30%;
+}
+
+/*Making the heading of the aside section white so it stands out from the background*/
+#add_resources h2 {
+    color: white;
+}
+
+/*The codes below create consistent styling across the website*/
+#services {
+    font-weight: bold;
+    list-style: circle;
+}
+
+#reviews {
+    font-weight: bold;
+    list-style: circle;
+}
+
+#staff {
+    font-weight: bold;
+    list-style: circle;
+}
+
+#evt_p {
+    font-weight: bold;
+    list-style: circle;
+}
+
+#stores {
+    font-weight: bold;
+    list-style: circle;
+}
+
+/*Styling for the links in the about us web page*/
+.about_options:link {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/*The links turn red when they are hovered over*/
+.about_options:hover {
+    color: red;
+}
+
+/*The additional resources section links will be coloured brown and will be bold so they stand out*/
+.add_resources:link {
+    color: brown;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*The additional resources links turn beige after they have been visited*/
+.add_resources:visited {
+    color: beige;
+}
+
+/*The additional resources links will turn red if they are focued on or hovered over*/
+.add_resources:hover, .add_resources:focus {
+    color: red;
+}
+
+/*Resets to default margins and padding for the figure elements*/
+figure, figcaption {
+    margin: 0;
+    padding: 0;
+}
+
+/*Centres the table in the middle of the page*/
+figure {
+    max-width: 800px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/*Caption styled to clearly label the table*/
+figcaption {
+    display: block;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 150%;
+}
+
+/*Table styling to present membership and pricing clearly*/
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+th {
+    text-align: center;
+}
+
+td {
+    text-align: left;
+    background-color: lightskyblue;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 0.2em 0.7em;
+}
+
+/*Makes the font for the table headings bold and makes the background a darker blue*/
+thead {
+    font-weight: bold;
+    background-color: rgb(59, 59, 203);
+}
+
+/*Media query which makes the font size smaller for medium sized screens*/
+@media only screen and (max-width: 800px)
+{
+    body {
+        font-size: 80%;
+    }
+}
+
+/*Media query which makes the font size smaller for small screens (mobile phones)
+Switches from the horizontal navigation menu to the mobile menu*/
+@media only screen and (max-width: 650px)
+{
+    #nav_menu_1 {
+        display: none;
+    }
+
+    #mobile_menu {
+        display: block;
+    }
+}

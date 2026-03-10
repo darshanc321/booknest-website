@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="main.css"> <!--Link the page to the main stylesheet-->
+        <link rel="stylesheet" href="slicknav.css"> <!--Links the page to the slicknav stylesheet used to support smaller screens/mobile phones-->
+        <meta charset="UTF-8"> <!--Ensures correct text rendering-->
+        <meta name="viewport" content="width=device-width, initial-scale=1"> <!--Enables responsove behaviour on mobile phones and other devices-->
+        <title>Booknest | Memberships</title> <!--Title of the page which will be displayed on the browser tab-->
+    </head>
+    <body>
+        <header>
+            <a href="index.html"> <!--Header element which has the logo that links back to the homepage-->
+                <img src="Logos Jan 2026/iter 4-1.png" alt="Company Logo" id="logo">
+            </a>
+            <h1>Membership and Pricing</h1> <!--Main heading of this page-->
+        </header>
+        <main>
+            <nav id="mobile_menu"></nav> <!--Empty nav element which is used by SlickNav which will create the mobile menu-->
+            <nav id="nav_menu_1"> <!--Main navigation menu used by devices with larger screens such as computers-->
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                     <!--The class "current" is given to the page the user is currently visiting-->
+                    <li><a href="memberships_and_pricing.html" class="current">Memberships</a></li>
+                    <li><a href="events_and_promotions.html">Events &amp; Promotions</a></li>
+                    <!--Reviews has a sub menu which groups reviews and write a review together-->
+                    <li><a href="user_reviews.html">Reviews</a>
+                        <ul>
+                            <li><a href="review.html">Write a Review</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="featured_bookstores.html">Featured Stores</a></li>
+                    <!--About Us has a sub menu which groups About Us, About the Business and Staff Members together-->
+                    <li><a href="about_us.html" class="lastitem">About Us</a>
+                        <ul>
+                            <li><a href="about_business.html">About the Business</a></li>
+                            <li><a href="staff_members.html">Staff members</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <figure>
+                <figcaption>Booknest Memberships &amp; Pricing</figcaption> <!--The title of the table-->
+                <table> <!--This creates the table on the webpage so the memberships can be displayed in a clear table format-->
+                    <thead> <!--Creates the table headings-->
+                        <tr>
+                            <th>Membership Type</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody> <!--The data in the body of the table is shown in this element-->
+                        <tr> <!--Each row will show different membership options with Booknest-->
+                            <td>Booknest Box</td>
+                            <td>This is a monthly subscription service that will provide you with 1 book per month and when you sign up a free bookmark will be given</td>
+                            <td>&pound;9.99 per month</td>
+                        </tr>
+                        <tr>
+                            <td>Summer Reading Box</td>
+                            <td>This will provide you with an assorted selection of 5 paperback books which will perfect to read during your summer holiday, whether you are spending the summer away or at home</td>
+                            <td>&pound;24.99</td>
+                        </tr>
+                        <tr>
+                            <td>Gift Cards</td>
+                            <td>The perfect gift for yourself or any book lovers you know. e-Gift cards that can be used at any of our partnered stores</td>
+                            <td>&pound;10&dash;&pound;100</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </figure>
+        </main>
+        <footer> <!--Footer contains the company name and copyright information-->
+            &copy Booknest Ltd 2026
+        </footer>
+        <script src="https://code.jquery.com/jquery-2.1.3.min.js"></script> <!--jQuery library required for SlickNav functionality-->
+        <script src="jquery.slicknav.min.js"></script> <!--Plugin script for responsive navigation-->
+        <script src="slicknav_init.js"></script> <!--Initialisation script for SlickNav-->
+    </body>
+</html>

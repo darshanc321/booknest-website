@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="main.css"> <!--Link the page to the main stylesheet-->
+        <link rel="stylesheet" href="slicknav.css"> <!--Links the page to the slicknav stylesheet used to support smaller screens/mobile phones-->
+        <meta charset="UTF-8"> <!--Ensures correct text rendering-->
+        <meta name="viewport" content="width=device-width, initial-scale=1"> <!--Enables responsove behaviour on mobile phones and other devices-->
+        <!--Meta element below provides a summary of the website for search engines-->
+        <meta name="description" content="Booknest helps readers discover new books and reviews of books. Also booknest provides information on independent bookstores across the UK.You can explore memberships, featured stores, events, and more.">
+        <!--Meta element below with keywords support basic SEO and content discoverability-->
+        <meta name="keywords" content="Booknest, books, independent bookstores, book reviews, reading lists, UK bookstores, fiction books, non-fiction books">
+        <title>Booknest | Helping you to discover and support independent book stores</title> <!--Title of the page which will be displayed on the browser tab-->
+    </head>
+    <body>
+        <!--Header element which has the logo that links back to the homepage-->
+        <header>
+            <a href="index.html">
+                <img src="Logos Jan 2026/iter 4-1.png" alt="Booknest Logo" id="logo">
+            </a>
+            <h1>Welcome to Booknest</h1> <!--Main heading of this page-->
+        </header>
+        <main>
+            <nav id="mobile_menu"></nav> <!--Empty nav element which is used by SlickNav which will create the mobile menu-->
+            <nav id="nav_menu_1"> <!--Main navigation menu used by devices with larger screens such as computers-->
+                <ul>
+                    <li><a href="index.html" class="current">Home</a></li> <!--The class "current" is given to the page the user is currently visiting-->
+                    <li><a href="memberships_and_pricing.html">Memberships</a></li>
+                    <li><a href="events_and_promotions.html">Events &amp; Promotions</a></li>
+                    <!--Reviews has a sub menu which groups reviews and write a review together-->
+                    <li><a href="user_reviews.html">Reviews</a>
+                        <ul>
+                            <li><a href="review.html">Write a Review</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="featured_bookstores.html">Featured Stores</a></li>
+                    <!--About Us has a sub menu which groups About Us, About the Business and Staff Members together-->
+                    <li><a href="about_us.html" class="lastitem">About Us</a>
+                        <ul>
+                            <li><a href="about_business.html">About the Business</a></li>
+                            <li><a href="staff_members.html">Staff members</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <p id="company_statement"> <!--This element gives the statement which gives the user a description of what Booknest is-->
+                BookNest supports independent bookshops by amplifying their reach online. It's a space for readers to share, explore, and celebrate books
+            </p>
+            <!--Aside section which provides additional links that users will find useful such a s books to read and the importance of reading-->
+            <aside id="add_resources">
+                <h2>Additional Resources</h2>
+                <ul>
+                    <li><a href="https://www.crawshawacademy.org.uk/seecmsfile/?id=165" class="add_resources">Why it is important read</a></li>
+                    <li><a href="https://www.panmacmillan.com/blogs/general/best-non-fiction-books" class="add_resources">A list of non-fiction books</a></li>
+                    <li><a href="https://www.panmacmillan.com/blogs/fiction/best-fiction-books" class="add_resources">A list of fiction books</a></li>
+                    <li><a href="https://www.goodreads.com/genres" class="add_resources">Books by Genre</a></li>
+                </ul>
+            </aside>
+            <h2> <!--Heading which lets users know this is where they can register with Booknest-->
+                Register with Booknest
+            </h2>
+            <!--The element below is a link which acts as a button which takes users to the registration form-->
+            <a href="register.html" id="register_button">Click here to register</a>
+        </main>
+        <footer> <!--Footer contains the company name and copyright information-->
+            &copy; Booknest Ltd 2026
+        </footer>
+        <script src="https://code.jquery.com/jquery-2.1.3.min.js"></script> <!--jQuery library required for SlickNav functionality-->
+        <script src="jquery.slicknav.min.js"></script> <!--Plugin script for responsive navigation-->
+        <script src="slicknav_init.js"></script> <!--Initialisation script for SlickNav-->
+    </body>
+</html>

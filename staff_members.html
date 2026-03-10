@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="main.css"> <!--Link the page to the main stylesheet-->
+        <link rel="stylesheet" href="slicknav.css"> <!--Links the page to the slicknav stylesheet used to support smaller screens/mobile phones-->
+        <meta charset="UTF-8"> <!--Ensures correct text rendering-->
+        <meta name="viewport" content="width=device-width, initial-scale=1"> <!--Enables responsove behaviour on mobile phones and other devices-->
+        <title>Booknest | Staff Members</title> <!--Title of the page which will be displayed on the browser tab-->
+    </head>
+    <body>
+        <header>
+            <a href="index.html"> <!--Header element which has the logo that links back to the homepage-->
+                <img src="Logos Jan 2026/iter 4-1.png" alt="Company Logo" id="logo">
+            </a>
+            <h1> <!--Main heading of this page-->
+                Our Staff
+            </h1>
+        </header>
+        <main>
+            <nav id="mobile_menu"></nav> <!--Empty nav element which is used by SlickNav which will create the mobile menu-->
+            <nav id="nav_menu_1"> <!--Main navigation menu used by devices with larger screens such as computers-->
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="memberships_and_pricing.html">Memberships</a></li>
+                    <li><a href="events_and_promotions.html">Events &amp; Promotions</a></li>
+                    <!--Reviews has a sub menu which groups reviews and write a review together-->
+                    <li><a href="user_reviews.html">Reviews</a>
+                        <ul>
+                            <li><a href="review.html">Write a review</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="featured_bookstores.html">Featured Stores</a></li>
+                    <!--The class "current" is given to both about us and staff members because staff members is the sub menu. So both elements need the class current-->
+                    <!--About Us has a sub menu which groups About Us, About the Business and Staff Members together-->
+                    <li><a href="about_us.html" class="lastitem current">About Us</a>
+                        <ul>
+                            <li><a href="about_business.html">About the Business</a></li>
+                            <li><a href="staff_members.html" class="current">Staff members</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <ul id="staff"> <!--A list which shows the current staff members of Booknest-->
+                <li>Clara Holt - Editorial Director</li>
+                <li>Samuel Green - Community Manager</li>
+                <li>Josh Ng - Logistics Coordinator</li>
+            </ul>
+        </main>
+        <footer> <!--Footer contains the company name and copyright information-->
+            &copy; Booknest Ltd 2026
+        </footer>
+        <script src="https://code.jquery.com/jquery-2.1.3.min.js"></script> <!--jQuery library required for SlickNav functionality-->
+        <script src="jquery.slicknav.min.js"></script> <!--Plugin script for responsive navigation-->
+        <script src="slicknav_init.js"></script> <!--Initialisation script for SlickNav-->
+    </body>

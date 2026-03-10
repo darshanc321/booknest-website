@@ -1,0 +1,30 @@
+/*Creates a space between each field element in the registration form*/
+div {
+    margin-bottom: 1em;
+}
+
+/*Gets the first label within each form row. The inline-block display allows labels to sit beside input elements.
+  The text is aligned to the right. Width is fixed to ensure a consistent layout. Vertical-align is used to align labels to the top of taller inputs*/
+form div label:first-child {
+    display: inline-block;
+    width: 11em;
+    text-align: right;
+    vertical-align: top;
+}
+
+/*This makes the element in span which is * the colour red as aligns it*/
+span {
+    color: red;
+    vertical-align: top;
+}
+
+/*This styles the footer as required*/
+footer {
+    color: darkgrey;
+    background-color: white;
+}
+
+/*This will display the error messages in red*/
+.messages {
+    color: red;
+}
